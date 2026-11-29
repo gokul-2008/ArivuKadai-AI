@@ -2,6 +2,15 @@
 
 **Speak. Record. Grow.**
 
+## 🏆 Hackathon
+
+**Scaler × Wispr Flow – India Runs on Voice | Build for Bharat 2026**
+
+- **Track:** Livelihoods and Small Business
+- **Project:** ArivuKadai AI
+- **Team Name:** SoloSpark
+- **Tagline:** Speak. Record. Grow.
+
 ArivuKadai AI is a voice-first Kirana credit (Udhaar) ledger web application designed for small Indian retailers and grocery store owners. It provides natural voice entry in Tamil, Tanglish, and English with an explicit confirmation step before saving data to a local SQLite database.
 
 ---
